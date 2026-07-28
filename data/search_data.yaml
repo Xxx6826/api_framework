@@ -1,0 +1,12 @@
+test_cases:
+  - name: "正常搜索-中文"
+    params: {"q": "三体"}
+    expected_keyword: "三体"
+
+  - name: "正常搜索-英文"
+    params: {"q": "Python"}
+    expected_keyword: "Python"
+
+  - name: "边界值-空字符串"
+    params: {"q": ""}
+    expected_keyword: null   # 空字符串，不校验具体词，只保证状态码200

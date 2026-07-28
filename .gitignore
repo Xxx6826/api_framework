@@ -1,0 +1,19 @@
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
+
+# IDE配置
+.vscode/
+.idea/
+
+# 测试临时文件
+allure_results/
+allure_report/
+
+# pytest缓存
+.pytest_cache/
